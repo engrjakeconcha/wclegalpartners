@@ -1,0 +1,176 @@
+:root {
+  color-scheme: dark;
+  --navy: #172536;
+  --gold: #c5ad83;
+  --white: #ffffff;
+  --gray: #f3f4f6;
+  --serif: "Baskerville", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --sans: system-ui, sans-serif;
+  --inset: clamp(0.75rem, 2.8vw, 2.75rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-block-size: 100vh;
+  min-block-size: 100svh;
+  margin: 0;
+  padding: var(--inset);
+  background:
+    radial-gradient(ellipse at 50% 33%, #25384c 0%, transparent 66%),
+    var(--navy);
+  color: var(--white);
+  font-family: var(--sans);
+  text-align: center;
+}
+
+.frame {
+  position: absolute;
+  inset: var(--inset);
+  border: 1px solid rgb(197 173 131 / 30%);
+  pointer-events: none;
+}
+
+.frame::before,
+.frame::after {
+  position: absolute;
+  inset-inline: -1px;
+  block-size: 1.25rem;
+  content: "";
+  background: linear-gradient(var(--gold), var(--gold)) left top / 1.25rem 1px,
+              linear-gradient(var(--gold), var(--gold)) right top / 1.25rem 1px;
+  background-repeat: no-repeat;
+  border-inline: 1px solid var(--gold);
+}
+
+.frame::before {
+  inset-block-start: -1px;
+}
+
+.frame::after {
+  inset-block-end: -1px;
+  transform: rotate(180deg);
+}
+
+main {
+  display: grid;
+  place-items: center;
+  padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem);
+}
+
+p,
+h1 {
+  margin: 0;
+}
+
+.wordmark {
+  padding-inline-start: 0.18em;
+  color: var(--gold);
+  font: 600 clamp(0.88rem, 2.1vw, 1.25rem) / 1.35 var(--serif);
+  letter-spacing: 0.18em;
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-block: clamp(1.3rem, 3.4vw, 2rem);
+  color: var(--gold);
+}
+
+.ornament::before,
+.ornament::after {
+  inline-size: 3rem;
+  block-size: 1px;
+  background: currentColor;
+  opacity: 0.48;
+  content: "";
+}
+
+.ornament span {
+  inline-size: 0.42rem;
+  block-size: 0.42rem;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+
+h1 {
+  font: 400 clamp(2.55rem, 8vw, 6.15rem) / 0.98 var(--serif);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+h1 em {
+  display: block;
+  color: var(--gold);
+  font-weight: inherit;
+}
+
+.message {
+  max-inline-size: 34rem;
+  margin: clamp(1.4rem, 3.8vw, 2.2rem) auto 0;
+  color: var(--gray);
+  font-size: clamp(0.92rem, 1.5vw, 1.0625rem);
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+.message p + p {
+  margin-block-start: 0.55rem;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  margin-block-start: clamp(1.4rem, 4vw, 2.45rem);
+  padding: 0.62rem 0.9rem;
+  border: 1px solid rgb(197 173 131 / 42%);
+  border-radius: 2rem;
+  color: var(--gold);
+  font-size: 0.69rem;
+  line-height: 1.4;
+}
+
+.status span {
+  font-weight: 650;
+  letter-spacing: 0.1em;
+}
+
+footer {
+  display: grid;
+  gap: 0.32rem;
+  margin-inline: clamp(1rem, 4vw, 3rem);
+  padding: 1rem 0.35rem clamp(1.05rem, 2.8vw, 1.65rem);
+  border-block-start: 1px solid rgb(197 173 131 / 25%);
+  color: var(--gray);
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+
+footer strong {
+  font-weight: 600;
+}
+
+footer a {
+  color: var(--gold);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+footer a:hover {
+  color: var(--white);
+}
+
+footer a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 0.25rem;
+}
