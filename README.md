@@ -10,7 +10,7 @@ Commit and push updates to `main`. In **Settings → Pages**, set **Source** to 
 
 ## GoDaddy and HTTPS
 
-Verify ownership of `clegalpartners.com` in GitHub, then set it under **Settings → Pages → Custom domain** before pointing the domain at Pages. The repository-root `CNAME` records the hostname. The GitHub Pages setting controls domain routing for an Actions deployment. [GitHub custom domain setup](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+Verify ownership of `wclegalpartners.com` in GitHub, then set it under **Settings → Pages → Custom domain** before pointing the domain at Pages. The repository-root `CNAME` records the hostname. The GitHub Pages setting controls domain routing for an Actions deployment. [GitHub custom domain setup](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 
 In GoDaddy, open the domain's **DNS** tab and use **Add New Record**. Review any existing records for `@` and `www` before making changes. Leave mail and other unrelated records in place. [GoDaddy A records](https://www.godaddy.com/help/add-an-a-record-19238) · [GoDaddy CNAME records](https://www.godaddy.com/help/add-a-cname-record-19236)
 
