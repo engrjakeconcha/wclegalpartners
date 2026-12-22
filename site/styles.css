@@ -149,7 +149,6 @@ details p{margin:0 0 20px 56px}
   .photos img{height:100%}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.split .founder-photo{max-width:490px;justify-self:center;aspect-ratio:1;object-position:top}
 .partner-overview{padding-block:clamp(40px,4vw,72px)}
 .partner-overview .partner-image{display:block;margin-top:30px;border-radius:24px}
 .partner-overview .copy p{margin-block:22px}
@@ -235,4 +234,12 @@ details p{margin:0 0 20px 56px}
   .retention{border-left:0;border-top:1px solid #ffffff42;padding-top:28px;text-align:left}
   .directory summary{gap:10px}
   .directory details p{margin-left:0}
+}
+
+.about-intro h1{font-size:clamp(42px,4.8vw,74px);margin-bottom:28px}
+.about-intro h2{font-size:clamp(25px,2.1vw,34px);color:var(--blue);letter-spacing:-.03em}
+.about-intro img{object-position:center 36%}
+@media(max-width:740px){
+  .about-intro{gap:26px;padding-block:32px}
+  .about-intro img{aspect-ratio:1.45}
 }
