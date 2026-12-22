@@ -1,10 +1,10 @@
-# WC Legal Partners coming-soon site
+# WC Legal Partners website
 
-JCIT Services developed this single-page site for WC Legal Partners.
+JCIT Services developed this site for WC Legal Partners.
 
 ## Preview and update
 
-Run `python3 -m http.server 4173 --directory site` from the repository root and open [the local preview](http://localhost:4173/). Update the copy in `site/index.html` and the styling in `site/styles.css`. Keep the linked JCIT Services credit visible in the footer.
+Run `python3 -m http.server 4173 --directory site` from the repository root and open [the local preview](http://localhost:4173/). Update the copy in the individual HTML pages under `site/` and the styling in `site/styles.css`. Keep the linked JCIT Services credit visible in the footer.
 
 Commit and push updates to `main`. In **Settings → Pages**, set **Source** to **GitHub Actions** for the initial setup. The deployment workflow publishes `site/` and lists the live URL on its run page under **Actions**. You can also run the workflow manually from `main`.
 

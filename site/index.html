@@ -4,28 +4,85 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#172536">
-  <title>WC Legal Partners | Coming Soon</title>
-  <link rel="icon" href="./favicon.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./site.js" defer></script>
+  <meta name="description" content="WC Legal Partners provides U.S. lawyers and law firms with pre-vetted, trained and managed Virtual Legal Partners based in the Philippines.">
+  <title>Virtual Legal Partners for U.S. Law Firms | WC Legal Partners</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <div class="frame" aria-hidden="true"></div>
-  <main>
-    <div class="announcement">
-      <p class="wordmark">WC LEGAL PARTNERS</p>
-      <div class="ornament" aria-hidden="true"><span></span></div>
-      <h1>Our Website Is <em>Coming Soon.</em></h1>
-      <div class="message">
-        <p>We're currently building our website to provide you with a better online experience.</p>
-        <p>Thank you for your patience. We look forward to connecting with you soon.</p>
-      </div>
-      <p class="status">Status: <span>WEBSITE UNDER DEVELOPMENT</span></p>
+  <header>
+    <div class="wrap bar">
+      <a href="./"><img src="navy.svg" width="483" height="102" alt="WC Legal Partners"></a>
+      <button class="menu" aria-expanded="false" aria-controls="nav">Menu <span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="./" aria-current="page">Home</a>
+        <div class="group">
+          <a href="about.html">About Us</a>
+          <button class="toggle" aria-label="About Us submenu" aria-controls="sub" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg></button>
+          <div id="sub"><a href="founder.html">Our Founder</a><a href="partners.html">Your Legal Partners</a></div>
+        </div>
+        <a href="services.html">What We Do</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="login.html" class="login"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>Partner Login</a>
+      </nav>
     </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap intro">
+        <div class="copy">
+          <h1>Virtual Legal Partners<br><em>for U.S. law firms.<svg aria-hidden="true" viewBox="0 0 400 24" preserveAspectRatio="none"><path d="M3 20Q140 -8 395 11Q230 5 3 24Z"/></svg></em></h1>
+          <p>Give your attorneys more time for client work. We vet, train and manage Virtual Legal Partners in the Philippines to support your firm’s day-to-day operations.</p>
+          <div class="actions">
+            <a href="services.html" class="button">Our Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+            <a href="contact.html" class="button outline">Contact Us</a>
+          </div>
+        </div>
+        <div class="portrait" role="region" aria-label="Working together" aria-roledescription="carousel">
+          <div class="slides" aria-live="polite">
+            <img class="selected" src="together.jpg" alt="Three people sharing a moment over a laptop">
+            <img src="listen.jpg" alt="A conversation at a meeting table" aria-hidden="true">
+            <img src="plan.jpg" alt="Reviewing a document together" aria-hidden="true">
+          </div>
+          <svg class="rays" viewBox="0 0 86 80" aria-hidden="true"><path d="M10 37L20 4M33 47L68 17M47 67L81 60"/></svg>
+          <a class="tour" href="#approach">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v24m-7 1h14M4 9q6 0 12-3 6 3 12 3M7 9 2 19h10L7 9m18 0-5 10h10L25 9M2 19q5 7 10 0m8 0q5 7 10 0"/></svg>
+            How we work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>
+          </a>
+          <div class="controls">
+            <button aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+            <button aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split guide" id="approach">
+      <div class="photos"><img src="screening.jpg" alt="" loading="lazy" class="selected"><img src="training.jpg" alt="" loading="lazy" class=""><img src="management.jpg" alt="" loading="lazy" class=""></div>
+      <div>
+        <h2>How we support your practice</h2>
+        <details name="steps" open>
+          <summary><span>01</span>Candidate screening</summary>
+          <p>You tell us which responsibilities you want to delegate. We screen candidates against those requirements before introducing them to your firm.</p>
+        </details>
+        <details name="steps" >
+          <summary><span>02</span>Training for your firm</summary>
+          <p>We prepare your Virtual Legal Partner to follow your firm’s procedures, communicate with your attorneys and flag questions that need your attention.</p>
+        </details>
+        <details name="steps" >
+          <summary><span>03</span>Ongoing management</summary>
+          <p>We manage your Virtual Legal Partner’s day-to-day performance and use your feedback to address concerns or adjust priorities.</p>
+        </details>
+        <a class="more" href="about.html">About WC Legal Partners <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
   </main>
   <footer>
-    <p>Website Designed &amp; Developed by <strong>JCIT Services</strong></p>
-    <p>Developer website: <a href="https://jcit.digital">https://jcit.digital</a></p>
+    <div class="wrap">
+      <a href="./"><img src="wc-legal-partners.svg" width="483" height="102" alt="WC Legal Partners"></a>
+      <nav aria-label="Footer"><a href="about.html">About Us</a><a href="services.html">What We Do</a><a href="contact.html">Contact Us</a><a href="login.html">Partner Login</a></nav>
+      <div class="credit">© 2026 WC Legal Partners <span>Website Designed &amp; Developed by <a href="https://jcit.digital">JCIT Services</a></span></div>
+    </div>
   </footer>
 </body>
 </html>
